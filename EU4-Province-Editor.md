@@ -4,14 +4,14 @@ EU4 Province Editor is a tool for creating 00_tradenode.txt for Europa Universal
 
 Province editor can mark province to a tradenode, set location and the outgoing trade
 
-Location of a tradenode
+# Location of a tradenode
 ![Location](https://age-of-times.de/Gfx/province_editor_location.png)
 
-Outgoing tradenode
+# Outgoing tradenode
 ![Location](https://age-of-times.de/Gfx/province_editor_outgoing.png)
 
-Incomming tradenode
+# Incomming tradenode
 ![Location](https://age-of-times.de/Gfx/province_editor_incomming.png)
 
-Finally, province editor can create the basic 00_tradenode.txt. Inlandflag and path, control must be set manually
+# Finally, province editor can create the basic 00_tradenode.txt. Inlandflag and path, control must be set manually
 ![Location](https://age-of-times.de/Gfx/00_tradenode.txt.png)
