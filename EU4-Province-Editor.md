@@ -8,7 +8,7 @@ Location of a tradenode
 ![Location](https://age-of-times.de/Gfx/province_editor_location.png)
 
 Outgoing tradenode
-![Location](https://age-of-times.de/Gfx/province_editor_outgoging.png)
+![Location](https://age-of-times.de/Gfx/province_editor_outgoing.png)
 
 Incomming tradenode
 ![Location](https://age-of-times.de/Gfx/province_editor_incomming.png)
